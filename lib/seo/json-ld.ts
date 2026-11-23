@@ -178,6 +178,58 @@ export function getProfessionalServiceSchema() {
   };
 }
 
+export type FaqSchemaItem = {
+  question: string;
+  answer: string;
+};
+
+export const defaultFaqSchemaItems: FaqSchemaItem[] = [
+  {
+    question: "Quanto tempo leva para criar um site ou landing page?",
+    answer:
+      "Landing pages focadas em conversão costumam ser entregues entre 5 e 10 dias úteis. Sites institucionais completos levam em média de 10 a 20 dias úteis, dependendo do número de páginas e integrações.",
+  },
+  {
+    question: "O site fica 100% meu ou preciso pagar mensalidade?",
+    answer:
+      "O código e o site são 100% seus, sem mensalidade obrigatória de plataforma. Você paga apenas o desenvolvimento do projeto e, se ainda não tiver, o registro anual do seu domínio próprio.",
+  },
+  {
+    question: "O site já vem otimizado para celular e para o Google?",
+    answer:
+      "Sim. Todos os projetos são desenvolvidos com abordagem mobile-first, carregamento rápido para Google PageSpeed e estrutura completa de SEO técnico (meta tags, sitemap, dados estruturados e URLs limpas).",
+  },
+  {
+    question: "Você ajuda a configurar o domínio e publicar o site no ar?",
+    answer:
+      "Sim. Eu cuido de toda a configuração técnica de hospedagem, domínio (.com.br ou .com), certificado SSL (HTTPS) e publicação final até o site estar no ar funcionando perfeitamente.",
+  },
+  {
+    question: "Como funciona o pagamento?",
+    answer:
+      "Normalmente trabalhamos com 50% na aprovação da proposta para iniciar o projeto e 50% na entrega final, antes da publicação oficial. Também avaliamos parcelamento conforme o escopo.",
+  },
+  {
+    question: "O site já vem pronto para receber campanhas de Google Ads e Meta Ads?",
+    answer:
+      "Sim. Estruturo a página com foco em conversão (CTAs claros para WhatsApp e formulário) e deixo o rastreamento de eventos pronto para conectar Google Analytics, Google Ads e Meta Pixel.",
+  },
+];
+
+export function getFaqSchema(items: FaqSchemaItem[] = defaultFaqSchemaItems) {
+  return {
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+}
+
 export function buildSchemaGraph(schemas: Record<string, unknown>[]) {
   return {
     "@context": "https://schema.org",

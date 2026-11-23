@@ -7,6 +7,7 @@ import ContactForm from "@/components/ContactForm";
 import FadeIn from "@/components/fade-in";
 import { Badge } from "@/components/ui/badge";
 import { useTranslations } from "@/lib/i18n";
+import { trackWhatsAppClick } from "@/lib/analytics";
 
 export default function ContactPage() {
   const t = useTranslations("contact");
@@ -52,6 +53,7 @@ export default function ContactPage() {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick("contact_page")}
               className="group flex items-start justify-between rounded-2xl border border-emerald-500/40 bg-emerald-500/5 p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500 hover:bg-emerald-500/10 hover:shadow-md"
             >
               <div className="flex items-start gap-4">

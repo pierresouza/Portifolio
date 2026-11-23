@@ -12,7 +12,6 @@ import {
   buildSchemaGraph,
   getPersonSchema,
   getProfessionalServiceSchema,
-  getWebPageSchema,
   getWebSiteSchema,
 } from "@/lib/seo/json-ld";
 import { siteConfig } from "@/lib/seo/site";
@@ -29,16 +28,16 @@ export const viewport: Viewport = {
   ],
 };
 
-const homeSchema = buildSchemaGraph([
+const globalSchema = buildSchemaGraph([
   getPersonSchema(),
   getWebSiteSchema(),
   getProfessionalServiceSchema(),
-  getWebPageSchema({
-    path: "/",
-    title: siteConfig.title,
-    description: siteConfig.description,
-  }),
 ]);
+
+const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-N3JT6QR8";
+const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
+const gadsId = process.env.NEXT_PUBLIC_GADS_ID?.trim();
+const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim();
 
 export default function RootLayout({
   children,
@@ -48,7 +47,23 @@ export default function RootLayout({
   return (
     <html lang={siteConfig.language} suppressHydrationWarning>
       <head>
-        <JsonLd data={homeSchema} />
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              window.gtag = gtag;
+              gtag('js', new Date());
+              ${gaId ? `gtag('config', '${gaId}');` : ""}
+              ${gadsId ? `gtag('config', '${gadsId}');` : ""}
+            `,
+          }}
+        />
+        <JsonLd data={globalSchema} />
         <meta
           name="google-site-verification"
           content={siteConfig.googleSiteVerification}
@@ -86,6 +101,22 @@ export default function RootLayout({
               data-api-key="hm_c4dcdbeefbdce2039aa0d02327677c405ed03fcc7fba1bbd"
               strategy="lazyOnload"
             />
+            {metaPixelId && (
+              <Script id="meta-pixel-init" strategy="afterInteractive">
+                {`
+                  !function(f,b,e,v,n,t,s)
+                  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+                  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+                  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+                  n.queue=[];t=b.createElement(e);t.async=!0;
+                  t.src=v;s=b.getElementsByTagName(e)[0];
+                  s.parentNode.insertBefore(t,s)}(window, document,'script',
+                  'https://connect.facebook.net/en_US/fbevents.js');
+                  fbq('init', '${metaPixelId}');
+                  fbq('track', 'PageView');
+                `}
+              </Script>
+            )}
             <Footer />
             <WhatsAppButton />
           </LocaleProvider>

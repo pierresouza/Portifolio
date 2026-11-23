@@ -88,7 +88,66 @@
     "ctaBannerTitle": "Pronto para ter um site que realmente traz resultados?",
     "ctaBannerDescription": "Vamos conversar sobre o seu projeto! Envie uma mensagem pelo WhatsApp ou formulário e receba uma proposta personalizada sem compromisso.",
     "ctaWhatsAppButton": "Falar comigo no WhatsApp",
-    "ctaContactButton": "Enviar mensagem por formulário"
+    "ctaContactButton": "Enviar mensagem por formulário",
+    "serviceLandingBadge": "Mobile-First & Conversão",
+    "serviceInstitutionalBadge": "Autoridade & Design Único",
+    "servicePerformanceBadge": "PageSpeed 90+ & Google SEO",
+    "serviceCustomBadge": "Next.js & Integrações"
+  },
+  "faq": {
+    "title": "Perguntas Frequentes",
+    "description": "Tire suas principais dúvidas sobre prazos, investimento e como funciona a criação do seu site.",
+    "q1": {
+      "question": "Quanto tempo leva para criar um site ou landing page?",
+      "answer": "Landing pages focadas em conversão costumam ser entregues entre 5 e 10 dias úteis. Sites institucionais completos levam em média de 10 a 20 dias úteis, dependendo do número de páginas e integrações."
+    },
+    "q2": {
+      "question": "O site fica 100% meu ou preciso pagar mensalidade?",
+      "answer": "O código e o site são 100% seus, sem mensalidade obrigatória de plataforma. Você paga apenas o desenvolvimento do projeto e, se ainda não tiver, o registro anual do seu domínio próprio."
+    },
+    "q3": {
+      "question": "O site já vem otimizado para celular e para o Google?",
+      "answer": "Sim. Todos os projetos são desenvolvidos com abordagem mobile-first, carregamento rápido para Google PageSpeed e estrutura completa de SEO técnico (meta tags, sitemap, dados estruturados e URLs limpas)."
+    },
+    "q4": {
+      "question": "Você ajuda a configurar o domínio e publicar o site no ar?",
+      "answer": "Sim. Eu cuido de toda a configuração técnica de hospedagem, domínio (.com.br ou .com), certificado SSL (HTTPS) e publicação final até o site estar no ar funcionando perfeitamente."
+    },
+    "q5": {
+      "question": "Como funciona o pagamento?",
+      "answer": "Normalmente trabalhamos com 50% na aprovação da proposta para iniciar o projeto e 50% na entrega final, antes da publicação oficial. Também avaliamos parcelamento conforme o escopo."
+    },
+    "q6": {
+      "question": "O site já vem pronto para receber campanhas de Google Ads e Meta Ads?",
+      "answer": "Sim. Estruturo a página com foco em conversão (CTAs claros para WhatsApp e formulário) e deixo o rastreamento de eventos pronto para conectar Google Analytics, Google Ads e Meta Pixel."
+    }
+  },
+  "quote": {
+    "badge": "Orçamento sem compromisso • Resposta rápida",
+    "title": "Tenha um site profissional que transforma visitantes em clientes",
+    "subtitle": "Crio landing pages de alta conversão e sites institucionais sob medida — rápidos no celular, otimizados para o Google e prontos para suas campanhas de tráfego pago.",
+    "primaryCta": "Pedir orçamento no WhatsApp",
+    "secondaryCta": "Preencher formulário",
+    "trustStrip1": "Código 100% seu (sem mensalidade)",
+    "trustStrip2": "Otimizado para Mobile e Google",
+    "trustStrip3": "Atendimento direto com o desenvolvedor",
+    "guaranteesTitle": "O que você garante fechando comigo",
+    "guaranteesSubtitle": "Sem templates genéricos lentos nem burocracia de agência. Foco total em resultado para o seu negócio.",
+    "g1Title": "Velocidade & Mobile-First",
+    "g1Desc": "Páginas leves que abrem rápido no 4G, reduzindo abandono de visitantes e melhorando o custo por clique no Google Ads.",
+    "g2Title": "Design Exclusivo para Sua Marca",
+    "g2Desc": "Layout sob medida pensado para transmitir credibilidade imediata e conduzir o visitante até o pedido de orçamento.",
+    "g3Title": "Pronto para Google & Anúncios",
+    "g3Desc": "SEO técnico completo, integração com WhatsApp, formulário funcional e eventos de conversão prontos para campanhas.",
+    "g4Title": "Entrega Completa no Ar",
+    "g4Desc": "Cuido da publicação, domínio próprio, certificado SSL (HTTPS) e suporte pós-entrega para você não se preocupar com a parte técnica.",
+    "projectsTitle": "Sites reais já entregues",
+    "projectsSubtitle": "Veja projetos publicados para empresas e marcas reais.",
+    "formSectionTitle": "Solicite seu orçamento agora",
+    "formSectionSubtitle": "Conte rapidamente o que você precisa (landing page, site institucional ou reformulação) e eu retorno com uma proposta clara de prazo e investimento.",
+    "whatsappBoxTitle": "Prefere agilidade pelo WhatsApp?",
+    "whatsappBoxDesc": "Clique no botão abaixo para conversar diretamente comigo e receber uma estimativa rápida para o seu projeto.",
+    "whatsappBoxButton": "Conversar agora no WhatsApp"
   },
   "about": {
     "title": "Quem está por trás de cada projeto",

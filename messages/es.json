@@ -88,7 +88,66 @@
     "ctaBannerTitle": "¿Listo para tener un sitio web que realmente traiga resultados?",
     "ctaBannerDescription": "¡Hablemos de su proyecto! Envíe un mensaje por WhatsApp o formulario y reciba una propuesta personalizada sin compromiso.",
     "ctaWhatsAppButton": "Hablar por WhatsApp",
-    "ctaContactButton": "Enviar mensaje por formulario"
+    "ctaContactButton": "Enviar mensaje por formulario",
+    "serviceLandingBadge": "Mobile-First y Conversión",
+    "serviceInstitutionalBadge": "Autoridad y Diseño Único",
+    "servicePerformanceBadge": "PageSpeed 90+ y Google SEO",
+    "serviceCustomBadge": "Next.js e Integraciones"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "description": "Resuelve tus principales dudas sobre plazos, inversión y cómo funciona la creación de tu sitio web.",
+    "q1": {
+      "question": "¿Cuánto tiempo toma crear un sitio web o landing page?",
+      "answer": "Las landing pages enfocadas en conversión suelen entregarse entre 5 y 10 días hábiles. Los sitios corporativos completos toman en promedio de 10 a 20 días hábiles según el alcance."
+    },
+    "q2": {
+      "question": "¿El sitio es 100% mío o debo pagar mensualidad?",
+      "answer": "El código y el sitio son 100% tuyos, sin mensualidad obligatoria de plataforma. Solo pagas el desarrollo y, si aún no tienes uno, el registro anual de tu dominio propio."
+    },
+    "q3": {
+      "question": "¿El sitio viene optimizado para celulares y Google?",
+      "answer": "Sí. Todos los proyectos se construyen con enfoque mobile-first, carga rápida para Google PageSpeed y estructura completa de SEO técnico (meta tags, sitemap, datos estructurados y URLs limpias)."
+    },
+    "q4": {
+      "question": "¿Ayudas a configurar el dominio y publicar el sitio?",
+      "answer": "Sí. Me encargo de toda la configuración técnica de hosting, dominio propio, certificado SSL (HTTPS) y publicación final hasta que el sitio esté en línea funcionando."
+    },
+    "q5": {
+      "question": "¿Cómo funciona el pago?",
+      "answer": "Normalmente trabajamos con 50% al aprobar la propuesta para iniciar el proyecto y 50% en la entrega final antes del lanzamiento oficial."
+    },
+    "q6": {
+      "question": "¿El sitio está listo para campañas de Google Ads y Meta Ads?",
+      "answer": "Sí. Estructuro la página con foco en conversión (botones claros de WhatsApp y formulario) y dejo el seguimiento de eventos listo para conectar Google Analytics, Google Ads y Meta Pixel."
+    }
+  },
+  "quote": {
+    "badge": "Cotización sin compromiso • Respuesta rápida",
+    "title": "Ten un sitio web profesional que convierte visitantes en clientes",
+    "subtitle": "Creo landing pages de alta conversión y sitios corporativos a medida — rápidos en celular, optimizados para Google y listos para tus campañas de tráfico pago.",
+    "primaryCta": "Pedir cotización por WhatsApp",
+    "secondaryCta": "Completar formulario",
+    "trustStrip1": "Código 100% tuyo (sin mensualidad)",
+    "trustStrip2": "Optimizado para Móvil y Google",
+    "trustStrip3": "Trato directo con el desarrollador",
+    "guaranteesTitle": "Lo que garantizas al trabajar conmigo",
+    "guaranteesSubtitle": "Sin plantillas lentas ni burocracia de agencia. Enfoque total en resultados para tu negocio.",
+    "g1Title": "Velocidad y Mobile-First",
+    "g1Desc": "Páginas ligeras que cargan rápido en 4G, reduciendo el abandono y mejorando el retorno de tus anuncios.",
+    "g2Title": "Diseño Exclusivo para Tu Marca",
+    "g2Desc": "Diseño a medida pensado para transmitir credibilidad inmediata y guiar al visitante hacia la cotización.",
+    "g3Title": "Listo para Google y Anuncios",
+    "g3Desc": "SEO técnico completo, integración con WhatsApp, formulario funcional y eventos de conversión listos para campañas.",
+    "g4Title": "Entrega Completa en Línea",
+    "g4Desc": "Me encargo de la publicación, dominio propio, certificado SSL (HTTPS) y soporte posterior al lanzamiento.",
+    "projectsTitle": "Sitios reales ya entregados",
+    "projectsSubtitle": "Explora proyectos publicados para empresas y marcas reales.",
+    "formSectionTitle": "Solicita tu cotización ahora",
+    "formSectionSubtitle": "Cuéntame brevemente qué necesitas (landing page, sitio institucional o rediseño) y te responderé con una propuesta clara de plazo e inversión.",
+    "whatsappBoxTitle": "¿Prefieres mayor rapidez por WhatsApp?",
+    "whatsappBoxDesc": "Haz clic abajo para hablar directamente conmigo y recibir una estimación rápida para tu proyecto.",
+    "whatsappBoxButton": "Hablar ahora por WhatsApp"
   },
   "about": {
     "title": "Quién está detrás de cada proyecto",

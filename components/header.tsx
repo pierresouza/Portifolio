@@ -45,15 +45,15 @@ const Header = () => {
       html: `
         <div class="flex flex-col justify-center items-center space-y-4 p-4">
           <a
-            href="/pierresouza_PTBR.pdf"
-            download="pierresouza_PTBR.pdf"
+            href="/Pierresouza_PTBR.pdf"
+            download="Pierresouza_PTBR.pdf"
             class="flex items-center justify-center w-[250px] h-[50px] bg-primary text-primary-foreground font-bold text-center rounded-md hover:bg-primary/90 transition-colors duration-300"
           >
             ${t("cvPortuguese")}
           </a>
           <a
-            href="/pierresouza_EN.pdf"
-            download="pierresouza_EN.pdf"
+            href="/Pierresouza_EN.pdf"
+            download="Pierresouza_EN.pdf"
             class="flex items-center justify-center w-[250px] h-[50px] bg-secondary text-secondary-foreground font-bold text-center rounded-md hover:bg-secondary/80 transition-colors duration-300"
           >
             ${t("cvEnglish")}

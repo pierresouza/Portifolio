@@ -6,8 +6,15 @@ import { FiAlertCircle, FiCheckCircle, FiSend } from "react-icons/fi";
 import { Button } from "@/components/ui/button";
 import { useTranslations } from "@/lib/i18n";
 import PhoneInput from "@/components/PhoneInput";
+import { trackContactSubmit } from "@/lib/analytics";
 
-export default function ContactForm() {
+type ContactFormProps = {
+  source?: string;
+};
+
+export default function ContactForm({
+  source = "Formulário de Contato do Portfólio",
+}: ContactFormProps) {
   const t = useTranslations("contact");
   const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY?.trim();
   const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID?.trim();
@@ -73,10 +80,11 @@ export default function ContactForm() {
         email: formData.email,
         phone: phoneState.fullWithDdi || "Não informado",
         message: formData.message,
-        source: "Formulário de Contato do Portfólio",
+        source,
         time: sentAt,
       });
 
+      trackContactSubmit(source);
       setStatus("success");
       setFormData({
         name: "",

@@ -1,13 +1,13 @@
 import { StaticImageData } from "next/image";
-import DescoInvest from "../../public/DescoInvest.png";
-import CapSyncLogo from "../../public/CapSync.jpg";
-import BiocidadeLogo from "../../public/Biocidade.jpg";
-import Portifolio from "../../public/portifolio.png";
-import RocketVisuals from "../../public/RocketVisuals.png";
-import CineseFilmes from "../../public/cineseFilmes.png";
-import seikopartners from "../../public/seikopartners.png";
-import powermanutencao from "../../public/powermanutencao.png";
-import levitacare from "../../public/levite.png";
+import DescoInvest from "../../public/DescoInvest.webp";
+import CapSyncLogo from "../../public/CapSync.webp";
+import BiocidadeLogo from "../../public/Biocidade.webp";
+import Portifolio from "../../public/portifolio.webp";
+import RocketVisuals from "../../public/RocketVisuals.webp";
+import CineseFilmes from "../../public/cineseFilmes.webp";
+import seikopartners from "../../public/seikopartners.webp";
+import powermanutencao from "../../public/powermanutencao.webp";
+import levitacare from "../../public/levite.webp";
 
 interface ProjectsProps {
   repoURL?: string;

@@ -88,7 +88,66 @@
     "ctaBannerTitle": "Ready to have a website that truly drives results?",
     "ctaBannerDescription": "Let us discuss your project! Send a message via WhatsApp or form to get a personalized proposal with no obligation.",
     "ctaWhatsAppButton": "Chat on WhatsApp",
-    "ctaContactButton": "Send a message via form"
+    "ctaContactButton": "Send a message via form",
+    "serviceLandingBadge": "Mobile-First & Conversion",
+    "serviceInstitutionalBadge": "Authority & Custom Design",
+    "servicePerformanceBadge": "PageSpeed 90+ & Google SEO",
+    "serviceCustomBadge": "Next.js & Integrations"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Answers to the most common questions about timelines, investment, and how website creation works.",
+    "q1": {
+      "question": "How long does it take to build a website or landing page?",
+      "answer": "Conversion-focused landing pages are typically delivered in 5 to 10 business days. Complete corporate websites take an average of 10 to 20 business days depending on scope and integrations."
+    },
+    "q2": {
+      "question": "Do I own the website 100%, or is there a monthly fee?",
+      "answer": "You own 100% of the code and website with no mandatory platform subscription. You only pay for development and, if you do not have one yet, your annual domain registration."
+    },
+    "q3": {
+      "question": "Is the website optimized for mobile and Google?",
+      "answer": "Yes. Every project is built mobile-first, optimized for fast loading on Google PageSpeed, and structured with complete technical SEO (meta tags, sitemap, structured data, and clean URLs)."
+    },
+    "q4": {
+      "question": "Do you help set up the domain and deploy the website live?",
+      "answer": "Yes. I handle the full technical setup including hosting, custom domain, SSL certificate (HTTPS), and final deployment until everything is live and running smoothly."
+    },
+    "q5": {
+      "question": "How does payment work?",
+      "answer": "Usually 50% upon proposal approval to start the project and 50% upon final delivery before official launch. Installment options can also be discussed depending on the scope."
+    },
+    "q6": {
+      "question": "Is the site ready for Google Ads and Meta Ads campaigns?",
+      "answer": "Yes. Pages are structured for conversion (clear WhatsApp and form CTAs) with event tracking ready to connect Google Analytics, Google Ads, and Meta Pixel."
+    }
+  },
+  "quote": {
+    "badge": "No-obligation quote • Fast response",
+    "title": "Get a professional website that turns visitors into clients",
+    "subtitle": "I build high-converting landing pages and custom corporate websites — fast on mobile, optimized for Google, and ready for your paid ad campaigns.",
+    "primaryCta": "Request quote on WhatsApp",
+    "secondaryCta": "Fill out the form",
+    "trustStrip1": "100% code ownership (no monthly lock-in)",
+    "trustStrip2": "Mobile & Google PageSpeed optimized",
+    "trustStrip3": "Direct communication with the developer",
+    "guaranteesTitle": "What you get when working with me",
+    "guaranteesSubtitle": "No bloated templates or agency overhead. Full focus on measurable business results.",
+    "g1Title": "Speed & Mobile-First",
+    "g1Desc": "Lightweight pages that load fast on mobile networks, reducing bounce rate and improving ad campaign ROI.",
+    "g2Title": "Custom Design for Your Brand",
+    "g2Desc": "Tailored layout built to convey immediate credibility and guide visitors smoothly toward requesting a quote.",
+    "g3Title": "Ready for Google & Paid Ads",
+    "g3Desc": "Complete technical SEO, WhatsApp integration, working lead form, and conversion events ready for ad campaigns.",
+    "g4Title": "End-to-End Live Delivery",
+    "g4Desc": "I handle deployment, custom domain, HTTPS/SSL, and post-launch support so you never worry about technical setup.",
+    "projectsTitle": "Real websites delivered",
+    "projectsSubtitle": "Explore live projects built for real businesses and brands.",
+    "formSectionTitle": "Request your quote now",
+    "formSectionSubtitle": "Briefly tell me what you need (landing page, business website, or redesign) and I will reply with a clear timeline and investment proposal.",
+    "whatsappBoxTitle": "Prefer a faster chat on WhatsApp?",
+    "whatsappBoxDesc": "Click below to message me directly and get a quick estimate for your project.",
+    "whatsappBoxButton": "Chat now on WhatsApp"
   },
   "about": {
     "title": "Who is behind every project",

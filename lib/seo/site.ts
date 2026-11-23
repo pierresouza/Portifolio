@@ -50,6 +50,7 @@ export const siteConfig = {
 
 export const siteRoutes = [
   { path: "/", priority: 1, changeFrequency: "weekly" as const },
+  { path: "/orcamento", priority: 0.95, changeFrequency: "weekly" as const },
   { path: "/projects", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/experience", priority: 0.8, changeFrequency: "monthly" as const },

@@ -3,6 +3,7 @@
 import React from "react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useTranslations } from "@/lib/i18n";
+import { trackWhatsAppClick } from "@/lib/analytics";
 
 export default function WhatsAppButton() {
   const t = useTranslations("home");
@@ -24,6 +25,7 @@ export default function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={label}
+        onClick={() => trackWhatsAppClick("floating_button")}
         className="group relative flex min-h-[48px] items-center gap-2.5 rounded-full bg-emerald-600 px-4 py-3 text-white shadow-lg shadow-emerald-600/30 transition-all duration-300 hover:scale-105 hover:bg-emerald-500 hover:shadow-xl hover:shadow-emerald-600/40 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2"
       >
         <span className="relative flex h-3 w-3" aria-hidden="true">

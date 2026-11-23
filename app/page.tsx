@@ -27,7 +27,26 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { freelanceProject } from "./projects/mockProjects";
 import FadeIn from "@/components/fade-in";
+import FaqSection from "@/components/FaqSection";
+import JsonLd from "@/components/JsonLd";
 import { useTranslations } from "@/lib/i18n";
+import { trackWhatsAppClick } from "@/lib/analytics";
+import {
+  buildSchemaGraph,
+  defaultFaqSchemaItems,
+  getFaqSchema,
+  getWebPageSchema,
+} from "@/lib/seo/json-ld";
+import { siteConfig } from "@/lib/seo/site";
+
+const homePageSchema = buildSchemaGraph([
+  getWebPageSchema({
+    path: "/",
+    title: siteConfig.title,
+    description: siteConfig.description,
+  }),
+  getFaqSchema(defaultFaqSchemaItems),
+]);
 
 export default function Home() {
   const featured = freelanceProject.slice(0, 3);
@@ -41,6 +60,7 @@ export default function Home() {
 
   return (
     <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+      <JsonLd data={homePageSchema} />
       {/* Hero Section */}
       <section className="grid items-center gap-10 md:grid-cols-2">
         <FadeIn className="flex flex-col gap-6" direction="right">
@@ -82,6 +102,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t("whatsappCta")}
+                onClick={() => trackWhatsAppClick("home_hero")}
               >
                 <FaWhatsapp className="h-4 w-4" aria-hidden="true" />
                 {t("whatsappCta")}
@@ -213,7 +234,7 @@ export default function Home() {
             </div>
             <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-primary">
               <FiCheckCircle className="h-4 w-4" aria-hidden="true" />
-              <span>Mobile-First & Conversão</span>
+              <span>{t("serviceLandingBadge")}</span>
             </div>
           </FadeIn>
 
@@ -235,7 +256,7 @@ export default function Home() {
             </div>
             <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-primary">
               <FiCheckCircle className="h-4 w-4" aria-hidden="true" />
-              <span>Autoridade & Design Único</span>
+              <span>{t("serviceInstitutionalBadge")}</span>
             </div>
           </FadeIn>
 
@@ -257,7 +278,7 @@ export default function Home() {
             </div>
             <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-primary">
               <FiCheckCircle className="h-4 w-4" aria-hidden="true" />
-              <span>PageSpeed 90+ & Google SEO</span>
+              <span>{t("servicePerformanceBadge")}</span>
             </div>
           </FadeIn>
 
@@ -279,7 +300,7 @@ export default function Home() {
             </div>
             <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-primary">
               <FiCheckCircle className="h-4 w-4" aria-hidden="true" />
-              <span>Next.js & Integrações</span>
+              <span>{t("serviceCustomBadge")}</span>
             </div>
           </FadeIn>
         </div>
@@ -446,6 +467,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <FaqSection />
+
       {/* High-Impact CTA Banner */}
       <section className="mt-20">
         <FadeIn
@@ -471,6 +495,7 @@ export default function Home() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={t("ctaWhatsAppButton")}
+                  onClick={() => trackWhatsAppClick("home_banner")}
                 >
                   <FaWhatsapp className="h-5 w-5" aria-hidden="true" />
                   {t("ctaWhatsAppButton")}
@@ -478,7 +503,7 @@ export default function Home() {
               </Button>
 
               <Button size="md" variant="outline" asChild className="min-h-[48px] px-6 font-semibold">
-                <Link href="/contact">{t("ctaContactButton")}</Link>
+                <Link href="/orcamento">{t("ctaContactButton")}</Link>
               </Button>
             </div>
           </div>
