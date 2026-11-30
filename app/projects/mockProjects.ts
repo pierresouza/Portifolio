@@ -70,7 +70,7 @@ export const ProjectsMock: Projects = {
 
 export const freelanceProject: ProjectsProps[] = [
   {
-    deployURL: "https://rocket-visuals.netlify.app/",
+    deployURL: "http://rocketvisuals.com.br/",
     image: RocketVisuals,
     translationKey: "rocketvisuals",
     description:
