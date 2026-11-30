@@ -7,6 +7,7 @@ import Footer from "../components/footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import JsonLd from "@/components/JsonLd";
 import { rootMetadata } from "@/lib/seo/metadata";
 import {
@@ -121,6 +122,7 @@ export default function RootLayout({
             <Footer />
             <WhatsAppButton />
             <Analytics />
+            <SpeedInsights />
           </LocaleProvider>
         </ThemeProvider>
       </body>
