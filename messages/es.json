@@ -293,6 +293,10 @@
     "spanish": "Español"
   },
   "projectItems": {
+    "synchr": {
+      "name": "SyncHR",
+      "description": "SyncHR es un copiloto de IA para calibración de liderazgo y guiones inteligentes, que permite generar pautas estructuradas, simular conversaciones difíciles y gestionar escalaciones de conflictos en conformidad con la LGPD."
+    },
     "biocidade": {
       "name": "Biocidade",
       "description": "Biocidade es una plataforma de mapeo de áreas verdes y preservación ambiental, desarrollada como Proyecto Integrador del curso de Desarrollo Fullstack JavaScript de Generation Brasil."
@@ -328,6 +332,10 @@
     "levitacare": {
       "name": "Levita Care",
       "description": "Sitio web institucional desarrollado para Levita Care, una empresa de servicios de salud y bienestar."
+    },
+    "ateliesuelicroche": {
+      "name": "Ateliê Sueli Crochê",
+      "description": "Tienda online completa desarrollada para Ateliê Sueli Crochê, especializada en alfombras artesanales de crochet, caminos de cocina, juegos de baño, mesa puesta y piezas a medida, con catálogo interactivo, favoritos, bolsa de compras y atención por WhatsApp."
     }
   },
   "experienceItems": {

@@ -8,6 +8,8 @@ import CineseFilmes from "../../public/cineseFilmes.webp";
 import seikopartners from "../../public/seikopartners.webp";
 import powermanutencao from "../../public/powermanutencao.webp";
 import levitacare from "../../public/levite.webp";
+import SyncHR from "../../public/synchr.webp";
+import AtelieSueliCroche from "../../public/ateliesuelicroche.webp";
 
 interface ProjectsProps {
   repoURL?: string;
@@ -25,6 +27,15 @@ interface Projects {
 
 export const ProjectsMock: Projects = {
   Project: [
+    {
+      deployURL: "https://synhc.tech/",
+      image: SyncHR,
+      translationKey: "synchr",
+      description:
+        "SyncHR é um copiloto de IA para calibração de liderança e roteiros inteligentes, permitindo gerar pautas estruturadas, simular conversas difíceis e gerenciar escalações de conflitos em conformidade com a LGPD.",
+      name: "SyncHR",
+      Techs: ["Next.js", "TypeScript", "Tailwind CSS", "IA"],
+    },
     {
       repoURL: "https://github.com/Projeto-Integrador-BioCidade",
       deployURL: "https://main--biocidade.netlify.app/",
@@ -69,6 +80,15 @@ export const ProjectsMock: Projects = {
 };
 
 export const freelanceProject: ProjectsProps[] = [
+  {
+    deployURL: "https://ateliesuelicroche.netlify.app/",
+    image: AtelieSueliCroche,
+    translationKey: "ateliesuelicroche",
+    description:
+      "Loja virtual completa desenvolvida para o Ateliê Sueli Crochê, especializada em tapetes artesanais, passadeiras, jogos de banheiro, mesa posta e peças sob medida, com catálogo interativo, favoritos, sacola de compras e atendimento via WhatsApp.",
+    name: "Ateliê Sueli Crochê",
+    Techs: ["Next.js", "TypeScript", "Tailwind CSS"],
+  },
   {
     deployURL: "http://rocketvisuals.com.br/",
     image: RocketVisuals,
