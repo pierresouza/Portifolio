@@ -51,12 +51,12 @@
     "availableBadge": "Disponível para novos projetos",
     "experienceTitle": "Experiência",
     "experienceDescription": "Anos atuando com interfaces",
-    "experienceYears": "2+ anos",
+    "experienceYears": "4+ anos",
     "projectsTitle": "Projetos",
     "projectsDescription": "Publicados e em desenvolvimento",
     "stackTitle": "Stack",
     "stackDescription": "Principais tecnologias",
-    "metricsYears": "2+ Anos",
+    "metricsYears": "4+ Anos",
     "metricsYearsLabel": "Criando interfaces modernas e de alta conversão",
     "metricsSpeed": "100% Rápido",
     "metricsSpeedLabel": "Carregamento instantâneo focado no Google PageSpeed",
@@ -151,7 +151,7 @@
   },
   "about": {
     "title": "Quem está por trás de cada projeto",
-    "role": "Desenvolvedor Front-End & Especialista em Criação de Sites",
+    "role": "Desenvolvedor Full Stack & Front-end | React, Next.js, TypeScript, Node.js",
     "description": "Desenvolvo interfaces acessíveis, ultra-rápidas e orientadas à conversão. Com experiência prática em React, Next.js, TypeScript e Design Systems, ajudo empresas, agências e startups a construírem uma presença digital memorável e eficiente.",
     "technologiesTitle": "Stack Principal & Ferramentas",
     "studyingTitle": "Aperfeiçoando & Explorando",
@@ -347,9 +347,21 @@
     },
     "job1": {
       "company": "Billink AI",
-      "role": "Desenvolvedor web",
-      "description": "Atuo no desenvolvimento de um SaaS voltado para auditoria de custos de infraestrutura de IA e cloud, democratizando o acesso ao FinOps para startups e transformando regras de negócio complexas em uma interface funcional, escalável e de alta performance.",
-      "description2": "Criação de dashboards interativos de FinOps com métricas de economia e tendências de custo. Implementação de Design System neo-brutalista brasileiro com Next.js e Tailwind CSS. Integração completa com Supabase (PostgreSQL, Auth e Storage). Interface de upload e monitoramento do pipeline de agentes de IA. Gestão de planos e monetização com Stripe e AbacatePay."
+      "role": "Desenvolvedor Full Stack",
+      "description": "Desenvolvimento de um SaaS de FinOps para auditoria e gestão de custos de infraestrutura de IA e cloud voltado para startups.",
+      "description2": "Painéis interativos de FinOps para análise de economia potencial e tendências de custo. Design System próprio e interfaces responsivas com Next.js, TypeScript e Tailwind CSS. Integração com Supabase (autenticação, PostgreSQL e armazenamento seguro de CSV/PDFs). Fluxo de upload e acompanhamento em tempo real do pipeline de agentes de IA e controle de planos com billing recorrente."
+    },
+    "job2": {
+      "company": "Baloon Consultoria de Marketing",
+      "role": "Desenvolvedor Web Jr.",
+      "description": "Atuação no desenvolvimento de landing pages modernas, responsivas e focadas em performance e conversão para clientes da consultoria.",
+      "description2": "Desenvolvimento de interfaces responsivas e escaláveis utilizando Next.js, Tailwind CSS, shadcn/ui e Animate on Scroll (AOS). Otimização de usabilidade, carregamento e performance web (Core Web Vitals). Condução de processos de build, deploy contínuo e CI/CD. Reestruturação de projetos existentes com foco em organização de código, manutenibilidade e experiência do usuário."
+    },
+    "job3": {
+      "company": "Baloon Consultoria de Marketing",
+      "role": "Desenvolvedor WordPress",
+      "description": "Criação e manutenção de sites sob medida para clientes da consultoria utilizando WordPress, temas personalizados e plugins.",
+      "description2": "Implementação de layouts responsivos e funcionalidades customizadas com WordPress, Elementor, PHP, HTML, CSS e JavaScript. Otimização de desempenho e melhoria da experiência de navegação em desktop e mobile. Colaboração direta com designers e outros desenvolvedores para entregas dentro do prazo e padrão de qualidade."
     },
     "job2": {
       "company": "Baloon Consultoria de Marketing",
@@ -366,26 +378,26 @@
     "job4": {
       "company": "Zanthus - Tecnologia de Resultados",
       "role": "Estagiário de desenvolvimento",
-      "description": "Atuei como Estagiário de Desenvolvimento, com foco na criação e evolução de interfaces modernas, dinâmicas e responsivas utilizando React.js e CSS, garantindo usabilidade intuitiva e eficiente.",
-      "description2": "Manutenção e criação de stories no Storybook para documentação e padronização dos componentes. Controle de versão via GitLab e atuação ágil com metodologia Kanban no Jira. Estudo e aplicação de Kotlin para expansão técnica."
+      "description": "Atuação no desenvolvimento e evolução de interfaces responsivas com foco em usabilidade e padronização de componentes.",
+      "description2": "Criação de componentes reutilizáveis e acessíveis em React.js e CSS. Manutenção e documentação de componentes no Storybook. Versionamento e colaboração em equipe com GitLab e fluxo ágil Kanban no Jira."
     },
     "job5": {
       "company": "Selo ESG Pro Brasil",
       "role": "Desenvolvedor web front end",
-      "description": "Atuei como desenvolvedor front-end utilizando Next.js, Tailwind CSS e Material UI para estruturar e arquitetar o projeto com interfaces modernas, inovadoras e funcionais.",
-      "description2": "Implementação de interfaces responsivas e estilização de componentes. Utilização de React Hooks para gerenciamento de estado. Requisições HTTP com Axios e tipagem via props."
+      "description": "Desenvolvimento front-end com Next.js, React, Tailwind CSS e Material UI, seguindo o design system definido pela equipe de design.",
+      "description2": "Implementação de interfaces responsivas e componentes tipados. Gerenciamento de estado com React Hooks e integração com APIs via Axios."
     },
     "job6": {
       "company": "PicPay",
       "role": "Desenvolvedor web front end - PicPay Invest",
-      "description": "Atuei como desenvolvedor front end no PicPay Invest, com ênfase na criação de interfaces produzindo uma experiência inovadora e funcional para usuários da plataforma financeira.",
-      "description2": "Execução de testes automatizados no back-end utilizando Cypress e implementação de testes no front-end com Ruby e Capybara. Navegação com React Router Dom, estilização com StyleSheet, Styled Components e Less, e testes unitários."
+      "description": "Desenvolvimento front-end na plataforma PicPay Invest, focado em interfaces financeiras responsivas alinhadas às diretrizes do time de design.",
+      "description2": "Construção de interfaces com React, React Router, Styled Components, Less e gerenciamento de estado com React Hooks. Implementação e execução de testes automatizados com Cypress e apoio na introdução de testes front-end com Ruby e Capybara."
     },
     "job7": {
       "company": "LionX",
       "role": "Assistente de analista de sistemas",
-      "description": "Atuei com foco no desenvolvimento de componentes e diagramação de telas, além da criação e validação de templates de e-mail marketing responsivos e consistentes.",
-      "description2": "Execução de testes e validações de templates assegurando compatibilidade, usabilidade em diferentes plataformas e fidelidade às diretrizes de design."
+      "description": "Desenvolvimento de componentes, diagramação de telas e criação/validação de templates de e-mail marketing com foco em compatibilidade entre plataformas e fidelidade ao design.",
+      "description2": "Validação de templates multiplataforma garantindo consistência visual, responsividade e aderência às diretrizes de design."
     }
   },
   "educationItems": {
@@ -397,9 +409,9 @@
     },
     "edu0": {
       "level": "Ensino Superior",
-      "course": "Curso Superior de Tecnologia (CST), Tecnologia da Informação",
+      "course": "Curso Superior de Tecnologia (CST), Análise e Desenvolvimento de Sistemas",
       "institution": "UNINTER Centro Universitário Internacional",
-      "description": "CST em TI com base teórico-prática nas áreas de desenvolvimento e infraestrutura. Ênfase em HTML, CSS, JavaScript, Java (POO), MySQL, versionamento com Git/GitHub e metodologias ágeis (Scrum/Kanban)."
+      "description": "CST em Análise e Desenvolvimento de Sistemas com base teórico-prática nas áreas de desenvolvimento e infraestrutura. Ênfase em HTML, CSS, JavaScript, Java (POO), MySQL, versionamento com Git/GitHub e metodologias ágeis (Scrum/Kanban)."
     },
     "eduSerasa": {
       "level": "Programa de Formação",

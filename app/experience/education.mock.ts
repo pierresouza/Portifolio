@@ -17,24 +17,13 @@ export const EducationMock: Education = {
   Studies: [
     {
       id: "0",
-      translationKey: "eduUtfpr",
-      Level: "Formação Complementar",
-      Course: "Web Programming Course, Computer Programming, Specific Applications",
-      Institution: "Universidade Tecnológica Federal do Paraná (UTFPR)",
-      Period: "06/2026",
-      Description:
-        "Curso de programação web com foco no desenvolvimento de software e aplicações específicas.",
-      Technologies: ["Programação Web", "Computer Programming", "Aplicações Específicas"],
-    },
-    {
-      id: "1",
       translationKey: "edu0",
       Level: "Ensino Superior",
-      Course: "Curso Superior de Tecnologia (CST), Tecnologia da Informação",
+      Course: "Curso Superior de Tecnologia (CST), Análise e Desenvolvimento de Sistemas",
       Institution: "UNINTER Centro Universitário Internacional",
       Period: "07/2025 - 12/2027",
       Description:
-        "CST em TI com base teórico-prática nas áreas de desenvolvimento e infraestrutura. Ênfase em HTML, CSS, JavaScript, Java (POO), MySQL, versionamento com Git/GitHub e metodologias ágeis (Scrum/Kanban).",
+        "CST em Análise e Desenvolvimento de Sistemas com base teórico-prática nas áreas de desenvolvimento e infraestrutura. Ênfase em HTML, CSS, JavaScript, Java (POO), MySQL, versionamento com Git/GitHub e metodologias ágeis (Scrum/Kanban).",
       Technologies: [
         "React.js",
         "MySQL",
@@ -46,29 +35,7 @@ export const EducationMock: Education = {
       ],
     },
     {
-      id: "2",
-      translationKey: "eduSerasa",
-      Level: "Programa de Formação",
-      Course: "Desenvolvimento de Software",
-      Institution: "Serasa Experian",
-      Period: "09/2025 - 12/2025",
-      Description:
-        "Programa de imersão e capacitação prática focado em engenharia e desenvolvimento de software corporativo.",
-      Technologies: ["Desenvolvimento", "Capacitação Profissional", "Boas Práticas"],
-    },
-    {
-      id: "3",
-      translationKey: "edu1",
-      Level: "Curso Técnico Integrado",
-      Course: "Língua Inglesa e Literaturas de Língua Inglesa",
-      Institution: "EF International Language Campuses",
-      Period: "09/2024 - 09/2025",
-      Description:
-        "Desenvolvimento de fluência e confiança para comunicação em inglês em contextos profissionais e imersão corporativa.",
-      Technologies: ["Comunicação", "Inglês Profissional", "ESL"],
-    },
-    {
-      id: "4",
+      id: "1",
       translationKey: "edu4",
       Level: "Bootcamp / Ensino Técnico",
       Course: "Pessoa Desenvolvedora Fullstack – JavaScript, Tecnologia da Informação",
@@ -88,7 +55,7 @@ export const EducationMock: Education = {
       ],
     },
     {
-      id: "5",
+      id: "2",
       translationKey: "edu6",
       Level: "Ensino Técnico",
       Course: "Desenvolvimento Web Java",
@@ -99,7 +66,7 @@ export const EducationMock: Education = {
       Technologies: ["HTML5", "CSS", "JavaScript", "MySQL", "Java"],
     },
     {
-      id: "6",
+      id: "3",
       translationKey: "edu7",
       Level: "Ensino Técnico",
       Course: "Desenvolvimento de Sistemas",

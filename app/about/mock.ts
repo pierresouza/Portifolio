@@ -1,6 +1,7 @@
 import { IconType } from "react-icons";
 import { RiHtml5Fill } from "react-icons/ri";
 import { RiCss3Fill } from "react-icons/ri";
+import { SiTypescript, SiNodedotjs, SiPostgresql, SiPrisma, SiSupabase, SiCypress } from "react-icons/si";
 import { SiStyledcomponents } from "react-icons/si";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { RiJavascriptFill } from "react-icons/ri";
@@ -38,6 +39,11 @@ export const knowledge: aboutProps[] = [
     color: "#F7DF1E",
   },
   {
+    title: "TypeScript",
+    aboutTechs: SiTypescript,
+    color: "#3178C6",
+  },
+  {
     title: "React",
     aboutTechs: RiReactjsFill,
     color: "#61DAFB",
@@ -46,6 +52,36 @@ export const knowledge: aboutProps[] = [
     title: "Next.js",
     aboutTechs: RiNextjsFill,
     color: "#000000",
+  },
+  {
+    title: "Node.js",
+    aboutTechs: SiNodedotjs,
+    color: "#339933",
+  },
+  {
+    title: "Tailwind CSS",
+    aboutTechs: RiTailwindCssFill,
+    color: "#06B6D4",
+  },
+  {
+    title: "PostgreSQL",
+    aboutTechs: SiPostgresql,
+    color: "#4169E1",
+  },
+  {
+    title: "Prisma",
+    aboutTechs: SiPrisma,
+    color: "#2D3748",
+  },
+  {
+    title: "Supabase",
+    aboutTechs: SiSupabase,
+    color: "#3ECF8E",
+  },
+  {
+    title: "Cypress",
+    aboutTechs: SiCypress,
+    color: "#17202C",
   },
   {
     title: "CSS",
@@ -99,11 +135,6 @@ export const studying: aboutProps[] = [
     title: "React Hook Form",
     aboutTechs: SiReacthookform,
     color: "#EC5990",
-  },
-  {
-    title: "Tailwind CSS",
-    aboutTechs: RiTailwindCssFill,
-    color: "#06B6D4",
   },
   {
     title: "MySQL",

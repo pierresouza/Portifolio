@@ -347,9 +347,21 @@
     },
     "job1": {
       "company": "Billink AI",
-      "role": "Desarrollador web",
-      "description": "Desarrollo de un SaaS de FinOps para auditoría de costos de infraestructura de IA y nube, democratizando el acceso a FinOps para startups y convirtiendo reglas complejas en interfaces de alto rendimiento.",
-      "description2": "Paneles interactivos de FinOps para análisis de ahorros y tendencias de costos. Design System neo-brutalista con Next.js y Tailwind CSS. Conexión completa con Supabase (PostgreSQL, Auth y Storage). Interfaz de monitoreo del flujo de agentes de IA. Gestión de planes y monetización con Stripe y AbacatePay."
+      "role": "Desarrollador Full Stack",
+      "description": "Desarrollo de un SaaS de FinOps para auditoría y gestión de costos de infraestructura de IA y nube para startups.",
+      "description2": "Paneles interactivos de FinOps para análisis de ahorros y tendencias de costos. Design System propio e interfaces responsivas con Next.js, TypeScript y Tailwind CSS. Integración completa con Supabase (Auth, PostgreSQL y almacenamiento seguro de CSV/PDFs). Interfaz de monitoreo en tiempo real del flujo de agentes de IA y facturación recurrente."
+    },
+    "job2": {
+      "company": "Baloon Consultoria de Marketing",
+      "role": "Desarrollador Web Jr.",
+      "description": "Desarrollo de landing pages modernas, responsivas y enfocadas en rendimiento y conversión para clientes de la consultora.",
+      "description2": "Interfaces responsivas y escalables con Next.js, Tailwind CSS, shadcn/ui y Animate on Scroll (AOS). Optimización de usabilidad, velocidad y Core Web Vitals. Conducción de procesos de build, despliegue continuo y CI/CD. Reestructuración de proyectos existentes para mejorar organización de código, mantenibilidad y experiencia de usuario."
+    },
+    "job3": {
+      "company": "Baloon Consultoria de Marketing",
+      "role": "Desarrollador WordPress",
+      "description": "Creación y mantenimiento de sitios a medida para clientes de la consultora usando WordPress, temas personalizados y plugins.",
+      "description2": "Implementación de layouts responsivos y funcionalidades a medida con WordPress, Elementor, PHP, HTML, CSS y JavaScript. Optimización de rendimiento y experiencia de navegación en escritorio y móvil. Colaboración directa con diseñadores y desarrolladores."
     },
     "job2": {
       "company": "Baloon Consultoría de Marketing",
@@ -366,26 +378,26 @@
     "job4": {
       "company": "Zanthus - Tecnología de Resultados",
       "role": "Pasante de desarrollo de software",
-      "description": "Desarrollo de interfaces modernas, dinámicas y responsivas con React.js y CSS, garantizando experiencia de usuario intuitiva y componentes reutilizables.",
-      "description2": "Mantenimiento y creación de stories en Storybook para documentación y estandarización. Control de versiones con GitLab y metodología Kanban en Jira. Estudio y práctica de Kotlin."
+      "description": "Desarrollo y evolución de interfaces responsivas enfocadas en usabilidad y estandarización de componentes.",
+      "description2": "Creación de componentes reutilizables y accesibles en React.js y CSS. Mantenimiento y documentación de componentes en Storybook. Control de versiones con GitLab y metodología Kanban en Jira."
     },
     "job5": {
       "company": "SELO ESG PRO Brasil",
       "role": "Desarrollador web front end",
-      "description": "Desarrollo front-end con Next.js, Tailwind CSS y Material UI, creando interfaces funcionales, responsivas y alineadas al diseño.",
-      "description2": "Estilización con Tailwind CSS y Material UI. Manejo de estado con React Hooks. Peticiones HTTP con Axios y tipado estricto de componentes."
+      "description": "Desarrollo front-end con Next.js, React, Tailwind CSS y Material UI siguiendo el design system definido por el equipo de diseño.",
+      "description2": "Implementación de interfaces responsivas y componentes tipados. Manejo de estado con React Hooks e integración de APIs con Axios."
     },
     "job6": {
       "company": "PicPay",
       "role": "Desarrollador web front end - PicPay Invest",
-      "description": "Desarrollo front-end en PicPay Invest, creando interfaces innovadoras y responsivas para los usuarios de la plataforma financiera.",
-      "description2": "Automatización de pruebas en el backend con Cypress y en el frontend con Ruby y Capybara. Navegación con React Router Dom, estilos con StyleSheet, Styled Components y Less, y pruebas unitarias."
+      "description": "Desarrollo front-end en la plataforma PicPay Invest, enfocado en interfaces financieras responsivas alineadas al diseño.",
+      "description2": "Construcción de interfaces con React, React Router, Styled Components, Less y React Hooks. Automatización de pruebas con Cypress y apoyo en pruebas front-end con Ruby y Capybara."
     },
     "job7": {
       "company": "LionX",
       "role": "Asistente de analista de sistemas",
-      "description": "Desarrollo de componentes, maquetación de pantallas y creación de plantillas de email marketing responsivas y compatibles.",
-      "description2": "Ejecución de pruebas y validaciones multiplataforma de plantillas, asegurando coherencia visual y calidad técnica."
+      "description": "Desarrollo de componentes, maquetación de pantallas y creación/validación de plantillas de email marketing responsivas y compatibles.",
+      "description2": "Validación multiplataforma de plantillas asegurando coherencia visual, responsividad y fidelidad al diseño."
     }
   },
   "educationItems": {
@@ -397,9 +409,9 @@
     },
     "edu0": {
       "level": "Educación Superior",
-      "course": "Curso Superior de Tecnología (CST), Tecnología de la Información",
+      "course": "Análisis y Desarrollo de Sistemas (CST)",
       "institution": "UNINTER Centro Universitario Internacional",
-      "description": "CST en TI con base teórico-práctica en desarrollo e infraestructura. Énfasis en HTML, CSS, JavaScript, Java (POO), MySQL, Git/GitHub y metodologías ágiles."
+      "description": "CST en Análisis y Desarrollo de Sistemas con base teórico-práctica en desarrollo e infraestructura. Énfasis en HTML, CSS, JavaScript, Java (POO), MySQL, Git/GitHub y metodologías ágiles."
     },
     "eduSerasa": {
       "level": "Programa de Formación",
