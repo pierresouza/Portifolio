@@ -62,6 +62,48 @@ export const ExperienceMock: Experience = {
     },
     {
       id: "2",
+      translationKey: "job2",
+      type: "freelance_startup",
+      Company: "Baloon Consultoria de Marketing",
+      Role: "Desenvolvedor Web Jr.",
+      Period: "01/2026 - Presente",
+      Description:
+        "Atuo como Desenvolvedor Web Júnior com Next.js, Tailwind CSS, Shadcn UI e Animate on Scroll na criação de landing pages modernas e responsivas, otimizando usabilidade, desempenho e conduzindo processos de build, deploy e CI/CD.",
+      Description2:
+        "Reestruturação de projetos garantindo escalabilidade, organização de código e entrega de soluções eficientes focadas na experiência do usuário.",
+      Technologies: [
+        "Next.js",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Animate on Scroll",
+        "Git",
+        "GitHub",
+      ],
+    },
+    {
+      id: "3",
+      translationKey: "job3",
+      type: "freelance_startup",
+      Company: "Baloon Consultoria de Marketing",
+      Role: "Desenvolvedor WordPress",
+      Period: "11/2025 - 12/2025",
+      Description:
+        "Atuei como desenvolvedor WordPress, responsável pela criação e manutenção de sites utilizando temas personalizados e plugins para atender às necessidades dos clientes.",
+      Description2:
+        "Implementação de funcionalidades específicas, otimização de desempenho e garantia de uma experiência fluida e responsiva, em colaboração próxima com designers e outros desenvolvedores.",
+      Technologies: [
+        "WordPress",
+        "PHP",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Elementor",
+        "Git",
+        "GitHub",
+      ],
+    },
+    {
+      id: "4",
       translationKey: "job4",
       type: "corporate",
       Company: "Zanthus - Tecnologia de Resultados",
@@ -81,7 +123,7 @@ export const ExperienceMock: Experience = {
       ],
     },
     {
-      id: "3",
+      id: "5",
       translationKey: "job5",
       type: "freelance_startup",
       Company: "Selo ESG Pro Brasil",
@@ -101,7 +143,7 @@ export const ExperienceMock: Experience = {
       ],
     },
     {
-      id: "4",
+      id: "6",
       translationKey: "job6",
       type: "corporate",
       Company: "PicPay",
@@ -123,7 +165,7 @@ export const ExperienceMock: Experience = {
       ],
     },
     {
-      id: "5",
+      id: "7",
       translationKey: "job7",
       type: "corporate",
       Company: "LionX",

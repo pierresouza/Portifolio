@@ -351,6 +351,18 @@
       "description": "Building a FinOps SaaS product for AI and cloud infrastructure cost auditing, democratizing FinOps for startups and turning complex business logic into high-performance web applications.",
       "description2": "Interactive FinOps dashboards displaying potential savings and cost trends. Brazilian neo-brutalist Design System using Next.js and Tailwind CSS. Full backend integration with Supabase (PostgreSQL, Auth, and Storage). AI agent pipeline monitoring and billing upload UI. Subscription monetization via Stripe and AbacatePay."
     },
+    "job2": {
+      "company": "Baloon Marketing Consulting",
+      "role": "Junior Web Developer",
+      "description": "Working as a Junior Web Developer using Next.js, Tailwind CSS, Shadcn UI, and Animate on Scroll to build modern, responsive landing pages, optimizing usability and performance while managing build, deploy, and CI/CD pipelines.",
+      "description2": "Project restructuring to ensure scalability, clean code organization, and efficient user-focused solutions."
+    },
+    "job3": {
+      "company": "Baloon Marketing Consulting",
+      "role": "WordPress Developer",
+      "description": "Worked as a WordPress developer responsible for creating and maintaining client websites using custom themes and plugins tailored to business requirements.",
+      "description2": "Implementation of custom features, performance optimization, and responsive user experience in close collaboration with designers and fellow developers."
+    },
     "job4": {
       "company": "Zanthus - Results Technology",
       "role": "Software Development Intern",

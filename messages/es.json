@@ -351,6 +351,18 @@
       "description": "Desarrollo de un SaaS de FinOps para auditoría de costos de infraestructura de IA y nube, democratizando el acceso a FinOps para startups y convirtiendo reglas complejas en interfaces de alto rendimiento.",
       "description2": "Paneles interactivos de FinOps para análisis de ahorros y tendencias de costos. Design System neo-brutalista con Next.js y Tailwind CSS. Conexión completa con Supabase (PostgreSQL, Auth y Storage). Interfaz de monitoreo del flujo de agentes de IA. Gestión de planes y monetización con Stripe y AbacatePay."
     },
+    "job2": {
+      "company": "Baloon Consultoría de Marketing",
+      "role": "Desarrollador Web Jr.",
+      "description": "Trabajo como Desarrollador Web Junior con Next.js, Tailwind CSS, Shadcn UI y Animate on Scroll en la creación de landing pages modernas y responsivas, optimizando usabilidad, rendimiento y gestionando procesos de build, deploy y CI/CD.",
+      "description2": "Reestructuración de proyectos garantizando escalabilidad, organización del código y entrega de soluciones eficientes enfocadas en la experiencia de usuario."
+    },
+    "job3": {
+      "company": "Baloon Consultoría de Marketing",
+      "role": "Desarrollador WordPress",
+      "description": "Trabajé como desarrollador WordPress, responsable de la creación y mantenimiento de sitios web utilizando temas personalizados y plugins para atender las necesidades de los clientes.",
+      "description2": "Implementación de funcionalidades específicas, optimización de rendimiento y garantía de una experiencia fluida y responsiva en colaboración con diseñadores y otros desarrolladores."
+    },
     "job4": {
       "company": "Zanthus - Tecnología de Resultados",
       "role": "Pasante de desarrollo de software",
