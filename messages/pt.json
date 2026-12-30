@@ -92,7 +92,13 @@
     "serviceLandingBadge": "Mobile-First & Conversão",
     "serviceInstitutionalBadge": "Autoridade & Design Único",
     "servicePerformanceBadge": "PageSpeed 90+ & Google SEO",
-    "serviceCustomBadge": "Next.js & Integrações"
+    "serviceCustomBadge": "Next.js & Integrações",
+    "recruitersTitle": "Para recrutadores",
+    "recruitersIntro": "Busco uma oportunidade júnior full stack ou front-end — remota no Brasil ou internacional (LATAM/worldwide), ou híbrida em São Paulo/SP.",
+    "recruitersExperience": "Atualmente sou estagiário de desenvolvimento full stack na Secretaria Municipal de Urbanismo e Licenciamento (SMUL), onde contribuo com plataformas internas e com o Design System da secretaria. Em paralelo, desenvolvo a Billink AI, projeto de estudo de caso de uma plataforma SaaS de FinOps para auditoria de custos de IA. Antes, atuei com interfaces financeiras e testes automatizados no PicPay Invest e com componentes reutilizáveis documentados em Storybook na Zanthus.",
+    "recruitersStack": "Stack: React, Next.js, TypeScript, Tailwind CSS, Node.js, NestJS, Prisma, PostgreSQL, Supabase, Storybook e Cypress. Inglês B2.",
+    "recruitersLinkedinButton": "Ver meu LinkedIn",
+    "recruitersGithubButton": "GitHub"
   },
   "faq": {
     "title": "Perguntas Frequentes",

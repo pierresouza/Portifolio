@@ -92,7 +92,13 @@
     "serviceLandingBadge": "Mobile-First & Conversion",
     "serviceInstitutionalBadge": "Authority & Custom Design",
     "servicePerformanceBadge": "PageSpeed 90+ & Google SEO",
-    "serviceCustomBadge": "Next.js & Integrations"
+    "serviceCustomBadge": "Next.js & Integrations",
+    "recruitersTitle": "For recruiters",
+    "recruitersIntro": "I am looking for a junior full-stack or front-end opportunity — remote in Brazil or international (LATAM/worldwide), or hybrid in São Paulo/SP.",
+    "recruitersExperience": "I am currently a full-stack development intern at the Municipal Secretariat of Urbanism and Licensing (SMUL), where I contribute to internal platforms and the secretariat's Design System. In parallel, I develop Billink AI, a case-study project for a FinOps SaaS platform for AI cost auditing. Previously, I worked on financial interfaces and automated tests at PicPay Invest and on reusable components documented in Storybook at Zanthus.",
+    "recruitersStack": "Stack: React, Next.js, TypeScript, Tailwind CSS, Node.js, NestJS, Prisma, PostgreSQL, Supabase, Storybook and Cypress. English B2.",
+    "recruitersLinkedinButton": "View my LinkedIn",
+    "recruitersGithubButton": "GitHub"
   },
   "faq": {
     "title": "Frequently Asked Questions",

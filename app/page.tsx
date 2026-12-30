@@ -467,6 +467,39 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* For Recruiters */}
+      <section id="recrutadores" aria-labelledby="recrutadores-titulo" className="mt-20">
+        <FadeIn delay={0.2} className="rounded-3xl border border-border/60 bg-muted/20 p-6 sm:p-10 lg:p-12">
+          <h2 id="recrutadores-titulo" className="text-2xl font-extrabold tracking-tight sm:text-3xl md:text-4xl">
+            {t("recruitersTitle")}
+          </h2>
+          <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+            {t("recruitersIntro")}
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+            {t("recruitersExperience")}
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+            {t("recruitersStack")}
+          </p>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <Button size="md" asChild className="min-h-[48px] gap-2 px-6 font-semibold">
+              <a href="https://www.linkedin.com/in/pierre-souza" target="_blank" rel="noopener noreferrer">
+                <FaLinkedin className="h-5 w-5" aria-hidden="true" />
+                {t("recruitersLinkedinButton")}
+              </a>
+            </Button>
+            <Button size="md" variant="outline" asChild className="min-h-[48px] gap-2 px-6 font-semibold">
+              <a href="https://github.com/pierresouza" target="_blank" rel="noopener noreferrer">
+                <FaGithub className="h-5 w-5" aria-hidden="true" />
+                {t("recruitersGithubButton")}
+              </a>
+            </Button>
+          </div>
+        </FadeIn>
+      </section>
+
       {/* FAQ Section */}
       <FaqSection />
 
