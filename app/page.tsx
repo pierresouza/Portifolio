@@ -43,7 +43,6 @@ const homePageSchema = buildSchemaGraph([
 const COMPANIES = [
   "SMUL · Prefeitura de SP",
   "Billink AI",
-  "Baloon",
   "Zanthus",
   "PicPay",
   "LionX",
@@ -138,7 +137,7 @@ export default function Home() {
       role: t("exp3Role"),
       period: t("exp3Period"),
       summary: t("exp3Summary"),
-      current: true,
+      current: false,
     },
     {
       company: t("exp4Company"),

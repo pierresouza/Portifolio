@@ -61,48 +61,6 @@ export const ExperienceMock: Experience = {
       ],
     },
     {
-      id: "2",
-      translationKey: "job2",
-      type: "corporate",
-      Company: "Baloon Consultoria de Marketing",
-      Role: "Desenvolvedor Web Jr.",
-      Period: "01/2026 - Presente",
-      Description:
-        "Atuação no desenvolvimento de landing pages modernas, responsivas e focadas em performance e conversão para clientes da consultoria.",
-      Description2:
-        "Desenvolvimento de interfaces responsivas e escaláveis utilizando Next.js, Tailwind CSS, shadcn/ui e Animate on Scroll (AOS); Otimização de usabilidade, carregamento e performance web (Core Web Vitals); Condução de processos de build, deploy contínuo e CI/CD; Reestruturação de projetos existentes com foco em organização de código, manutenibilidade e experiência do usuário.",
-      Technologies: [
-        "Next.js",
-        "Tailwind CSS",
-        "shadcn/ui",
-        "Animate on Scroll",
-        "Git",
-        "GitHub",
-      ],
-    },
-    {
-      id: "3",
-      translationKey: "job3",
-      type: "corporate",
-      Company: "Baloon Consultoria de Marketing",
-      Role: "Desenvolvedor WordPress",
-      Period: "11/2025 - 12/2025",
-      Description:
-        "Criação e manutenção de sites sob medida para clientes da consultoria utilizando WordPress, temas personalizados e plugins.",
-      Description2:
-        "Implementação de layouts responsivos e funcionalidades customizadas com WordPress, Elementor, PHP, HTML, CSS e JavaScript; Otimização de desempenho e melhoria da experiência de navegação em desktop e mobile; Colaboração direta com designers e outros desenvolvedores para entregas dentro do prazo e padrão de qualidade.",
-      Technologies: [
-        "WordPress",
-        "Elementor",
-        "PHP",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Git",
-        "GitHub",
-      ],
-    },
-    {
       id: "4",
       translationKey: "job4",
       type: "corporate",

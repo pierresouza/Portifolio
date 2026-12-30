@@ -46,7 +46,7 @@
     "name": "Pierre Souza",
     "role": "Full Stack & Front-end Developer",
     "stackSubtitle": "React · Next.js · TypeScript · Node.js · Design Systems",
-    "bio": "Software engineer with 4+ years of experience building scalable web applications, SaaS platforms, and Design Systems. Production experience at SMUL (City of São Paulo), Billink AI, Baloon, Zanthus, and PicPay, focused on clean code, performance, and product delivery.",
+    "bio": "Software engineer with 4+ years of experience building scalable web applications, SaaS platforms, and Design Systems. Production experience at SMUL (City of São Paulo), Billink AI, Zanthus, PicPay, and LionX, focused on clean code, performance, and product delivery.",
     "quoteButton": "Request a Quote",
     "whatsappCta": "WhatsApp Quote",
     "downloadCvCta": "Download CV (PT/EN)",
@@ -90,10 +90,10 @@
     "exp2Role": "Full Stack Developer",
     "exp2Period": "Feb 2026 – Present",
     "exp2Summary": "FinOps SaaS platform, custom Design System, Supabase/PostgreSQL, AI pipeline, and billing.",
-    "exp3Company": "Baloon Marketing Consultancy",
-    "exp3Role": "Jr. Web Developer",
-    "exp3Period": "Nov 2025 – Present",
-    "exp3Summary": "Progressed from WordPress to Next.js, Tailwind CSS, shadcn/ui, Core Web Vitals, and CI/CD.",
+    "exp3Company": "Zanthus — Results Technology",
+    "exp3Role": "Software Development Intern",
+    "exp3Period": "Nov 2024 – Aug 2025",
+    "exp3Summary": "Reusable, accessible components in React.js and CSS, Storybook documentation, and agile workflows with GitLab and Jira.",
     "exp4Company": "PicPay",
     "exp4Role": "Front-end Developer",
     "exp4Period": "Apr 2023 – Dec 2023",
@@ -368,30 +368,6 @@
       "role": "Full Stack Developer",
       "description": "Engineering a FinOps SaaS product for AI and cloud infrastructure cost auditing and management for startups.",
       "description2": "Interactive FinOps dashboards for potential savings and cost trend analysis. Custom Design System and responsive interfaces with Next.js, TypeScript, and Tailwind CSS. Full backend integration with Supabase (Auth, PostgreSQL, and secure CSV/PDF storage). Real-time AI agent pipeline upload/monitoring UI and recurring subscription billing."
-    },
-    "job2": {
-      "company": "Baloon Consultoria de Marketing",
-      "role": "Junior Web Developer",
-      "description": "Developing modern, responsive, performance- and conversion-focused landing pages for consulting clients.",
-      "description2": "Responsive and scalable interfaces using Next.js, Tailwind CSS, shadcn/ui, and Animate on Scroll (AOS). Usability, loading speed, and web performance optimization (Core Web Vitals). Leading build, continuous deployment, and CI/CD workflows. Refactoring existing projects for better code organization, maintainability, and user experience."
-    },
-    "job3": {
-      "company": "Baloon Consultoria de Marketing",
-      "role": "WordPress Developer",
-      "description": "Building and maintaining custom websites for consulting clients using WordPress, custom themes, and plugins.",
-      "description2": "Responsive layouts and custom features using WordPress, Elementor, PHP, HTML, CSS, and JavaScript. Performance optimization and improved navigation experience on desktop and mobile. Direct collaboration with designers and developers for on-time, high-quality deliveries."
-    },
-    "job2": {
-      "company": "Baloon Marketing Consulting",
-      "role": "Junior Web Developer",
-      "description": "Working as a Junior Web Developer using Next.js, Tailwind CSS, Shadcn UI, and Animate on Scroll to build modern, responsive landing pages, optimizing usability and performance while managing build, deploy, and CI/CD pipelines.",
-      "description2": "Project restructuring to ensure scalability, clean code organization, and efficient user-focused solutions."
-    },
-    "job3": {
-      "company": "Baloon Marketing Consulting",
-      "role": "WordPress Developer",
-      "description": "Worked as a WordPress developer responsible for creating and maintaining client websites using custom themes and plugins tailored to business requirements.",
-      "description2": "Implementation of custom features, performance optimization, and responsive user experience in close collaboration with designers and fellow developers."
     },
     "job4": {
       "company": "Zanthus - Results Technology",

@@ -46,7 +46,7 @@
     "name": "Pierre Souza",
     "role": "Desarrollador Full Stack & Front-end",
     "stackSubtitle": "React · Next.js · TypeScript · Node.js · Design Systems",
-    "bio": "Ingeniero de software con 4+ años de experiencia construyendo aplicaciones web escalables, SaaS y Design Systems. Experiencia en producción en SMUL (Alcaldía de São Paulo), Billink AI, Baloon, Zanthus y PicPay, con foco en código limpio, rendimiento y entrega de producto.",
+    "bio": "Ingeniero de software con 4+ años de experiencia construyendo aplicaciones web escalables, SaaS y Design Systems. Experiencia en producción en SMUL (Alcaldía de São Paulo), Billink AI, Zanthus, PicPay y LionX, con foco en código limpio, rendimiento y entrega de producto.",
     "quoteButton": "Solicitar Cotización",
     "whatsappCta": "Cotización por WhatsApp",
     "downloadCvCta": "Descargar CV (PT/EN)",
@@ -90,10 +90,10 @@
     "exp2Role": "Desarrollador Full Stack",
     "exp2Period": "Feb 2026 – Actual",
     "exp2Summary": "Plataforma SaaS de FinOps, Design System propio, Supabase/PostgreSQL, pipeline de IA y billing.",
-    "exp3Company": "Baloon Consultoría de Marketing",
-    "exp3Role": "Desarrollador Web Jr.",
-    "exp3Period": "Nov 2025 – Actual",
-    "exp3Summary": "Progresión de WordPress a Next.js, Tailwind CSS, shadcn/ui, Core Web Vitals y CI/CD.",
+    "exp3Company": "Zanthus — Tecnología de Resultados",
+    "exp3Role": "Pasante de Desarrollo de Software",
+    "exp3Period": "Nov 2024 – Ago 2025",
+    "exp3Summary": "Componentes reutilizables y accesibles en React.js y CSS, documentación en Storybook y flujo ágil con GitLab y Jira.",
     "exp4Company": "PicPay",
     "exp4Role": "Desarrollador Front-end",
     "exp4Period": "Abr 2023 – Dic 2023",
@@ -368,30 +368,6 @@
       "role": "Desarrollador Full Stack",
       "description": "Desarrollo de un SaaS de FinOps para auditoría y gestión de costos de infraestructura de IA y nube para startups.",
       "description2": "Paneles interactivos de FinOps para análisis de ahorros y tendencias de costos. Design System propio e interfaces responsivas con Next.js, TypeScript y Tailwind CSS. Integración completa con Supabase (Auth, PostgreSQL y almacenamiento seguro de CSV/PDFs). Interfaz de monitoreo en tiempo real del flujo de agentes de IA y facturación recurrente."
-    },
-    "job2": {
-      "company": "Baloon Consultoria de Marketing",
-      "role": "Desarrollador Web Jr.",
-      "description": "Desarrollo de landing pages modernas, responsivas y enfocadas en rendimiento y conversión para clientes de la consultora.",
-      "description2": "Interfaces responsivas y escalables con Next.js, Tailwind CSS, shadcn/ui y Animate on Scroll (AOS). Optimización de usabilidad, velocidad y Core Web Vitals. Conducción de procesos de build, despliegue continuo y CI/CD. Reestructuración de proyectos existentes para mejorar organización de código, mantenibilidad y experiencia de usuario."
-    },
-    "job3": {
-      "company": "Baloon Consultoria de Marketing",
-      "role": "Desarrollador WordPress",
-      "description": "Creación y mantenimiento de sitios a medida para clientes de la consultora usando WordPress, temas personalizados y plugins.",
-      "description2": "Implementación de layouts responsivos y funcionalidades a medida con WordPress, Elementor, PHP, HTML, CSS y JavaScript. Optimización de rendimiento y experiencia de navegación en escritorio y móvil. Colaboración directa con diseñadores y desarrolladores."
-    },
-    "job2": {
-      "company": "Baloon Consultoría de Marketing",
-      "role": "Desarrollador Web Jr.",
-      "description": "Trabajo como Desarrollador Web Junior con Next.js, Tailwind CSS, Shadcn UI y Animate on Scroll en la creación de landing pages modernas y responsivas, optimizando usabilidad, rendimiento y gestionando procesos de build, deploy y CI/CD.",
-      "description2": "Reestructuración de proyectos garantizando escalabilidad, organización del código y entrega de soluciones eficientes enfocadas en la experiencia de usuario."
-    },
-    "job3": {
-      "company": "Baloon Consultoría de Marketing",
-      "role": "Desarrollador WordPress",
-      "description": "Trabajé como desarrollador WordPress, responsable de la creación y mantenimiento de sitios web utilizando temas personalizados y plugins para atender las necesidades de los clientes.",
-      "description2": "Implementación de funcionalidades específicas, optimización de rendimiento y garantía de una experiencia fluida y responsiva en colaboración con diseñadores y otros desarrolladores."
     },
     "job4": {
       "company": "Zanthus - Tecnología de Resultados",
